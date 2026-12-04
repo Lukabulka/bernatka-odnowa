@@ -1,0 +1,39 @@
+---
+---
+<header class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <h1>Bernatka OdNowa</h1>
+      <p class="hero__place">Plaża i tereny rekreacyjne nad Zalewem Bernatka w Skarżysku-Kamiennej.</p>
+      <p class="hero__access">Czynne całorocznie - Dostępne dla każdego</p>
+      <nav aria-label="Skróty do sekcji" class="hero__nav">
+        <a class="btn btn--primary" href="#dla-kogo">Zobacz więcej</a>
+        <a class="btn" href="#dojazd">Dojazd nad zalew</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<style>
+  .hero {
+    background: var(--ink); color: #fff;
+    background-image: url('/img/bg-image.jpg');
+    background-size: cover; background-position: center;
+    padding-block: clamp(3rem, 9vw, 7rem) clamp(4rem, 10vw, 8rem);
+    clip-path: ellipse(120% 100% at 50% 0%);
+  }
+  .hero h1 { color: #fff; }
+  .hero__grid { display: grid; gap: 2rem; align-items: center; }
+  .hero__place { font-size: 1.25rem; }
+  .hero__access { color: var(--sand); font-weight: 600; }
+  .hero__nav { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+  .hero__img { color: #d6e6ea; border-color: var(--sand); background: rgba(255,255,255,.06); min-height: 16rem; }
+  .btn {
+    display: inline-block; padding: .75rem 1.25rem; border: 2px solid var(--sand);
+    color: #fff; text-decoration: none; font-weight: 600; border-radius: 4px;
+  }
+  .btn:hover { background: rgba(255,255,255,.12); }
+  .btn--primary { background: var(--sand); color: var(--ink); }
+  .btn--primary:hover { background: #f3e4bd; }
+  @media (min-width: 52rem) { .hero__grid { grid-template-columns: 1.2fr 1fr; } }
+</style>
